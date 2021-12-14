@@ -4,6 +4,6 @@
 # AutoGuide wiki!
 
 # Team:  
-## Diskhant Pravin Jain & Professor Lynne Grewe, 
+## Dikshant Pravin Jain & Professor Lynne Grewe, 
 ### ilab, Computer Science, CSUEB
 
